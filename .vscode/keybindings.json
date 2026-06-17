@@ -1,5 +1,0 @@
-{
-    "key": "ctrl+alt+F",
-    "command": "workbench.action.tasks.runTask",
-    "args": "Flash Device"
-}
